@@ -21,5 +21,5 @@ exclude-dirs="not4sync"
 PATH='/usr/lib/qt4/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/opt/android-sdk/platform-tools:/opt/android-sdk/tools:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games'
 SHELL=/bin/bash
 
-* * * * * yandex-disk status && find ~/Downloads/ ~/Images/ -type f -iregex '.*\.\(png\|gif\|jpg\|jpeg\|bmp\|webm\)' -exec mv {} ~/Yandex.Disk/images/ \;
+* * * * * yandex-disk status && find ~/Downloads/ ~/Images/ -maxdepth 1 -type f -iregex '.*\.\(png\|gif\|jpg\|jpeg\|bmp\|webm\)' -exec mv {} ~/Yandex.Disk/images/ \;
 ```
