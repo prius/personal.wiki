@@ -15,3 +15,8 @@ It should have the following line:
 ```
 exclude-dirs="not4sync"
 ```
+
+### Move images to Yandex.Disk by cron task
+```
+yandex-disk status && find ~/Downloads/ ~/Images/ -type f -iregex '.*\.\(png\|gif\|jpg\|jpeg\|bmp\|webm\)' -exec mv {} ~/Yandex.Disk/images/ \;
+```
