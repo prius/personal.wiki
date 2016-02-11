@@ -2,7 +2,7 @@
 ```
 sudo apt-get install davfs2
 mkdir ~/Yandex.Disk.webdav/
-sudo mount -t davfs https://webdav.yandex.ru ~/Yandex.Disk.webdav/
+sudo mount -t davfs -o uid=${USER} https://webdav.yandex.ru ~/Yandex.Disk.webdav/
 ```
 
 ### Yandex disk client
