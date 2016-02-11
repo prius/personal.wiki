@@ -1,6 +1,6 @@
 ### How to connect to disk via webdav
 ```
-sudo apt-get install davfs2
+sudo apt-get install davfs2 || sudo pacman -S davfs2
 mkdir ~/Yandex.Disk.webdav/
 sudo mount -t davfs -o uid=${USER} https://webdav.yandex.ru ~/Yandex.Disk.webdav/
 ```
